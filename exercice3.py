@@ -13,5 +13,18 @@ for nom, note in  notes.items():
         res=nom
 print(f"le meilleur éleve est :{res} avec une  note  de {max}/20");
 
+# on affiche la moyenne
+valuenotes=notes.values()
+moyenne=sum(valuenotes)/len(valuenotes)
+print("voici la moyenne de la classe {moyenne} ")
+# on cherche   ici les  éléves qui sont une  notes inférieur  à la moyenne
+print("ceux qui sont  dessus  de la moyenne")
+for nom, note in notes.items():
+    if note > moyenne:
+        print(nom)
+
+
+    
+
 
     
